@@ -1,4 +1,4 @@
-# Go Banking System
+# Go Banking System (Educational purposes only)
 
 A simple banking backend built from scratch with **Go**, without using web frameworks such as Echo, Fiber, Gin, or similar frameworks.
 
