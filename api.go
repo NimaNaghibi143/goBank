@@ -1,10 +1,17 @@
 package main
 
 import (
+	"encoding/json"
 	"net/http"
 
 	"github.com/gorilla/mux"
 )
+
+func WriteJson(w http.ResponseWriter, status int, v any) error {
+	w.WriteHeader(status)
+	w.Header().Set("Content-type", "application/json")
+	return json.NewEncoder(w).Encode(v)
+}
 
 type apiFunc func(http.ResponseWriter, *http.Request) error
 
